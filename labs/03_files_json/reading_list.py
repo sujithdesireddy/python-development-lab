@@ -10,14 +10,13 @@ def load_items():
     if not DATA_FILE.exists():
         return []
     try:
-        content = DATA_FILE.read_text(encoding="utf-8")
-        data = json.loads(content)
+        data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as error:
-        print(f"Could not load saved list: {error}")
-        return []
-    if not isinstance(data, list):
-        print("Saved data must be a JSON list.")
-        return []
+        raise RuntimeError(
+            f"Could not safely load {DATA_FILE.name}; original file was left unchanged."
+        ) from error
+    if not isinstance(data, list) or not all(isinstance(item, str) for item in data):
+        raise RuntimeError("Saved data must be a JSON list of book-title strings.")
     return data
 
 
@@ -29,7 +28,12 @@ def save_items(items):
 
 
 def main():
-    items = load_items()
+    try:
+        items = load_items()
+    except RuntimeError as error:
+        print(error)
+        return
+
     while True:
         print("\n1. Show books  2. Add book  3. Quit")
         choice = input("Choose: ").strip()
