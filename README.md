@@ -1,74 +1,53 @@
-# Python Development Lab 🐍
+# Python Development Lab 🧪
 
-A hands-on workspace for learning Python, strengthening problem-solving skills, and building practical programs.
+A practical engineering companion to [Python Practice](https://github.com/sujithdesireddy/python-practice).
 
-This repository is part of my learning journey as a B.Tech CSE (AI & ML) student. It will grow through regular practice, experiments, and projects.
+- **Python Practice** is the structured course: concepts, examples, exercises, and mini-projects.
+- **Python Development Lab** focuses on applying Python to real development workflows: project structure, files, JSON, APIs, databases, tests, debugging, and packaging.
 
-## 🎯 Goals
+This is a learning workspace. The roadmap is a plan, not a claim that every lab has been completed.
 
-- Build a strong foundation in Python.
-- Understand concepts by writing and running code.
-- Improve logical thinking and problem-solving.
-- Practise readable, reusable, well-organized code.
-- Gradually explore automation, APIs, and practical applications.
+## Lab roadmap
 
-## 🧭 Learning Roadmap
-
-| Stage | Topics | Progress |
+| Lab | Focus | Main outcome |
 |---|---|---|
-| 1. Fundamentals | Syntax, variables, data types, input/output, operators | In progress |
-| 2. Control Flow | Conditions, loops, nested logic | Planned |
-| 3. Data Structures | Strings, lists, tuples, sets, dictionaries | Planned |
-| 4. Functions & Modules | Functions, scope, imports, packages | Planned |
-| 5. Files & Errors | File handling, exceptions, debugging | Planned |
-| 6. Object-Oriented Python | Classes, objects, inheritance, encapsulation | Planned |
-| 7. Practical Python | Automation, APIs, JSON, useful libraries | Planned |
-| 8. Mini Projects | Small applications combining what I learn | Planned |
+| 01 | Project setup and virtual environments | Reproducible project setup |
+| 02 | Debugging and logging | Diagnose errors systematically |
+| 03 | Files, paths, and JSON | Build a persistent data utility |
+| 04 | HTTP and APIs | Read public API data safely |
+| 05 | SQLite | Build a small data-backed app |
+| 06 | Automated testing | Verify application behaviour |
+| 07 | Project structure and CLI design | Organise a maintainable command-line tool |
+| 08 | Git and release hygiene | Document, test, and prepare a project |
 
-## 📁 Repository Structure
+## Structure
 
 ```text
 python-development-lab/
-├── 01-fundamentals/
-├── 02-control-flow/
-├── 03-data-structures/
-├── 04-functions-and-modules/
-├── 05-files-and-exceptions/
-├── 06-object-oriented-programming/
-├── 07-practical-python/
-├── 08-mini-projects/
+├── labs/
+│   ├── 01_project_setup/
+│   ├── 02_debugging_logging/
+│   ├── 03_files_json/
+│   ├── 04_http_apis/
+│   ├── 05_sqlite/
+│   ├── 06_testing/
+│   ├── 07_cli_project/
+│   └── 08_git_release/
+├── resources/
+│   └── checklist.md
 └── README.md
 ```
 
-Topic folders will contain practice programs and, where useful, short explanations of the concepts.
+## Run a lab
+Install Python 3, clone this repository, open a lab folder, and follow its README. Prefer a virtual environment for labs that use third-party packages. Most early labs use only the Python standard library.
 
-## ▶️ Running the Programs
+## Working principles
+- Understand the problem before coding.
+- Keep examples small and reproducible.
+- Handle errors explicitly and test edge cases.
+- Never commit credentials, API keys, private data, or local environment folders.
+- Record only work actually completed.
 
-1. Install Python 3 from [python.org](https://www.python.org/downloads/).
-2. Clone this repository:
-   ```bash
-   git clone https://github.com/sujithdesireddy/python-development-lab.git
-   ```
-3. Open the folder in VS Code or another editor.
-4. Run a Python file:
-   ```bash
-   python path/to/file.py
-   ```
-
-Some projects may have their own dependencies and setup instructions.
-
-## 📌 Practice Guidelines
-
-- Start with simple, understandable solutions.
-- Use meaningful file and variable names.
-- Add comments when they clarify the logic.
-- Test programs with different inputs.
-- Revisit and improve earlier exercises as my understanding grows.
-
-## 🌱 Progress
-
-This is an actively developing learning repository. Topics and projects will be added as I work through the roadmap.
-
----
-
-**Learning by building, one Python program at a time.**
+## Related learning
+- [Python Practice](https://github.com/sujithdesireddy/python-practice) — fundamentals and exercises.
+- [AI & ML Learning Lab](https://github.com/sujithdesireddy/ai-ml-learning-lab) — data science and machine learning foundations.
