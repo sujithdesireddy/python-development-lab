@@ -3,7 +3,7 @@
 A practical engineering companion to [Python Practice](https://github.com/sujithdesireddy/python-practice).
 
 - **Python Practice** is the structured course: concepts, examples, exercises, and mini-projects.
-- **Python Development Lab** focuses on applying Python to real development workflows: project structure, files, JSON, APIs, databases, tests, debugging, and packaging.
+- **Python Development Lab** focuses on applying Python to development workflows: project setup, files, JSON, APIs, databases, testing, debugging, and release hygiene.
 
 This is a learning workspace. The roadmap is a plan, not a claim that every lab has been completed.
 
@@ -34,7 +34,8 @@ python-development-lab/
 │   ├── 07_cli_project/
 │   └── 08_git_release/
 ├── resources/
-│   └── checklist.md
+│   ├── checklist.md
+│   └── STUDY_TRACKER.md
 └── README.md
 ```
 
@@ -46,7 +47,7 @@ Install Python 3, clone this repository, open a lab folder, and follow its READM
 - Keep examples small and reproducible.
 - Handle errors explicitly and test edge cases.
 - Never commit credentials, API keys, private data, or local environment folders.
-- Record only work actually completed.
+- Record only work actually completed in the study tracker.
 
 ## Related learning
 - [Python Practice](https://github.com/sujithdesireddy/python-practice) — fundamentals and exercises.
